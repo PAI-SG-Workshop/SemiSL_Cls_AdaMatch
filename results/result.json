@@ -1,0 +1,17 @@
+{
+ "name": "semib_adamatch",
+ "group": "SEMISL_B",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the supervised-only reference",
+ "metric": "test top-1 (36 classes)",
+ "value": 0.8986,
+ "chance": 0.8837,
+ "first10_loss": 0.81781,
+ "last10_loss": 0.14945,
+ "gpu_h": 0.04,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-24 16:03",
+ "notes": "AdaMatch (Berthelot et al. 2022) for SSL: relative confidence threshold (0.9 x mean labelled weak confidence), distribution alignment of unlabelled to labelled class marginals, ramped weight; 4000 steps; seed 777"
+}
